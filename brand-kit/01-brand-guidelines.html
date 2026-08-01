@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Such Is Life Maintenance Co — Brand Guidelines</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#0a0a0a;
+    --charcoal:#161310;
+    --charcoal-2:#211c17;
+    --gold:#c9a24b;
+    --gold-bright:#e7c468;
+    --bronze:#7a4b2a;
+    --cream:#ede6d6;
+    --grey:#a9a296;
+    --hairline:#3a332a;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--black);
+    color:var(--cream);
+    font-family:'Inter',system-ui,sans-serif;
+    line-height:1.6;
+  }
+  h1,h2,h3,.wordmark{
+    font-family:'Oswald',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    margin:0;
+  }
+  .wrap{max-width:1000px;margin:0 auto;padding:64px 24px 120px;}
+  header.hero{
+    text-align:center;
+    padding:80px 24px 56px;
+    border-bottom:1px solid var(--hairline);
+    background:
+      radial-gradient(ellipse at top, rgba(201,162,75,0.10), transparent 60%),
+      var(--black);
+  }
+  header.hero img{width:150px;height:150px;object-fit:cover;border-radius:12px;border:1px solid var(--hairline);margin-bottom:24px;}
+  header.hero h1{font-size:2.6rem;color:var(--gold-bright);}
+  header.hero p.tag{color:var(--grey);letter-spacing:0.3em;text-transform:uppercase;font-size:0.8rem;margin-top:10px;}
+  .slogan{
+    display:inline-block;margin-top:28px;padding:10px 28px;
+    border:1px solid var(--gold);border-radius:2px;
+    font-family:'Oswald',sans-serif;letter-spacing:0.15em;text-transform:uppercase;
+    color:var(--gold-bright);font-size:0.95rem;
+  }
+  section{margin-top:72px;}
+  section h2{font-size:1.5rem;color:var(--gold-bright);border-bottom:1px solid var(--hairline);padding-bottom:14px;margin-bottom:28px;}
+  section p{color:var(--grey);max-width:70ch;}
+  .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;}
+  .swatch{border:1px solid var(--hairline);border-radius:6px;overflow:hidden;background:var(--charcoal);}
+  .swatch .fill{height:90px;}
+  .swatch .label{padding:12px 14px;font-size:0.85rem;}
+  .swatch .name{font-weight:600;color:var(--cream);}
+  .swatch .hex{color:var(--grey);font-family:monospace;font-size:0.8rem;margin-top:2px;}
+  .type-sample{padding:24px;border:1px solid var(--hairline);border-radius:6px;background:var(--charcoal);margin-bottom:16px;}
+  .type-sample .meta{color:var(--grey);font-size:0.8rem;margin-top:10px;font-family:monospace;}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  @media (max-width:640px){.grid-2{grid-template-columns:1fr;}}
+  .card{border:1px solid var(--hairline);border-radius:6px;padding:20px 22px;background:var(--charcoal);}
+  .card h3{color:var(--gold-bright);font-size:1rem;margin-bottom:10px;}
+  .do{border-left:3px solid var(--gold);}
+  .dont{border-left:3px solid var(--bronze);}
+  .card ul{margin:0;padding-left:18px;color:var(--grey);font-size:0.92rem;}
+  .card li{margin-bottom:6px;}
+  .logo-tile{
+    background:var(--charcoal-2);
+    border:1px solid var(--hairline);
+    border-radius:6px;
+    padding:36px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .logo-tile img{width:180px;height:180px;object-fit:cover;border-radius:8px;}
+  .logo-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;}
+  @media (max-width:640px){.logo-row{grid-template-columns:1fr;}}
+  .logo-row .logo-tile.on-white{background:var(--cream);}
+  code{background:var(--charcoal-2);padding:2px 6px;border-radius:4px;font-size:0.85em;}
+  footer{text-align:center;color:var(--grey);font-size:0.8rem;margin-top:100px;border-top:1px solid var(--hairline);padding-top:24px;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="assets/logo-original.png" alt="Such Is Life Maintenance Co logo">
+  <h1>Such Is Life Maintenance Co</h1>
+  <p class="tag">Brand Guidelines · Est. 2026</p>
+  <div class="slogan">Armed for the Job</div>
+</header>
+
+<div class="wrap">
+
+  <section>
+    <h2>Brand at a glance</h2>
+    <p>
+      The original mark is rugged, industrial, and a little irreverent — a rust-worn
+      badge built from a pressure-washer wand, crossed revolvers, and a welding
+      helmet. This kit keeps that attitude but cleans up the delivery: swap the
+      weathered rust and olive tones for a tighter, more premium <strong>black &amp;
+      gold</strong> system so the brand reads as confident and professional across a
+      website, invoices, and contracts — not just on a worn metal sign.
+    </p>
+  </section>
+
+  <section>
+    <h2>Logo</h2>
+    <div class="logo-row">
+      <div class="logo-tile"><img src="assets/logo-original.png" alt="Logo on black"></div>
+      <div class="logo-tile on-white"><img src="assets/logo-original.png" alt="Logo on white"></div>
+      <div class="logo-tile"><img src="assets/logo-original.png" alt="Logo on gold" style="background:var(--gold);border-radius:8px;padding:4px;"></div>
+    </div>
+    <div class="grid-2" style="margin-top:20px;">
+      <div class="card do">
+        <h3>Do</h3>
+        <ul>
+          <li>Keep clear space around the badge at least equal to the height of the "MW" plate</li>
+          <li>Use the full badge (crest + ribbon + "Armed for the Job" + Est. 2026) for anything official — invoices, contracts, the website header</li>
+          <li>Use the "MW" monogram alone only for small spaces (favicon, social avatar, embroidery)</li>
+        </ul>
+      </div>
+      <div class="card dont">
+        <h3>Don't</h3>
+        <ul>
+          <li>Don't recolour the badge itself — it stays as supplied; brand colour comes from what surrounds it</li>
+          <li>Don't stretch, skew, or drop the ribbon/slogan when space is tight — shrink the whole mark instead</li>
+          <li>Don't place the badge on busy photography without a dark overlay behind it</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Colour palette</h2>
+    <p>Black carries the brand; gold does the talking. Bronze is a small nod back to the original rust tones — use it sparingly, never as a primary colour.</p>
+    <div class="swatches">
+      <div class="swatch"><div class="fill" style="background:#0a0a0a;"></div><div class="label"><div class="name">Black</div><div class="hex">#0A0A0A</div></div></div>
+      <div class="swatch"><div class="fill" style="background:#161310;"></div><div class="label"><div class="name">Charcoal</div><div class="hex">#161310</div></div></div>
+      <div class="swatch"><div class="fill" style="background:#c9a24b;"></div><div class="label"><div class="name">Gold</div><div class="hex">#C9A24B</div></div></div>
+      <div class="swatch"><div class="fill" style="background:#e7c468;"></div><div class="label"><div class="name">Gold Bright</div><div class="hex">#E7C468</div></div></div>
+      <div class="swatch"><div class="fill" style="background:#7a4b2a;"></div><div class="label"><div class="name">Bronze (accent only)</div><div class="hex">#7A4B2A</div></div></div>
+      <div class="swatch"><div class="fill" style="background:#ede6d6;"></div><div class="label"><div class="name">Cream</div><div class="hex">#EDE6D6</div></div></div>
+      <div class="swatch"><div class="fill" style="background:#a9a296;"></div><div class="label"><div class="name">Grey (muted text)</div><div class="hex">#A9A296</div></div></div>
+    </div>
+    <p style="margin-top:20px;"><strong>Ratio:</strong> roughly 70% black/charcoal, 20% cream/grey text, 10% gold. If gold starts to dominate a page, it's too much — gold marks the important thing (a CTA, a heading, a total), not the whole page.</p>
+  </section>
+
+  <section>
+    <h2>Typography</h2>
+    <div class="type-sample">
+      <div style="font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:0.04em;font-size:2rem;color:var(--gold-bright);">Armed For The Job</div>
+      <div class="meta">Oswald · Headings, slogan, section titles · always uppercase, letter-spacing 0.03–0.06em</div>
+    </div>
+    <div class="type-sample">
+      <div style="font-family:'Inter',sans-serif;font-size:1.05rem;">Reliable maintenance and repair work, done properly the first time. We show up, we get it done, and we stand behind it.</div>
+      <div class="meta">Inter · Body copy, invoices, contracts · regular/medium weight, sentence case</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Voice &amp; tone</h2>
+    <div class="grid-2">
+      <div class="card">
+        <h3>We are</h3>
+        <ul>
+          <li>Straight-talking — no jargon, no fluff</li>
+          <li>Dependable — we say what we'll do and do it</li>
+          <li>A little rugged, a little dry-humoured</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>We are not</h3>
+        <ul>
+          <li>Corporate or over-polished</li>
+          <li>Salesy or hype-driven</li>
+          <li>Apologetic about being direct</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Applying the palette</h2>
+    <p>Practical mapping used across the website, invoices, quotes and contracts in this kit:</p>
+    <ul style="color:var(--grey);">
+      <li><code>#0A0A0A</code> — page/document background</li>
+      <li><code>#161310</code> — card/section panels, table stripes</li>
+      <li><code>#C9A24B</code> — headings, borders, table headers, totals</li>
+      <li><code>#E7C468</code> — buttons, links, hover states, key emphasis</li>
+      <li><code>#EDE6D6</code> — primary body text on dark backgrounds</li>
+      <li><code>#7A4B2A</code> — dividers or small tags where a warmer accent is wanted</li>
+    </ul>
+  </section>
+
+  <footer>Such Is Life Maintenance Co — Brand Guidelines v1.0</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!--
+  Such Is Life Maintenance Co — Quote / Estimate Template
+  Fill in the [PLACEHOLDERS], then File > Print > Save as PDF (or Ctrl/Cmd+P).
+-->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Quote — Such Is Life Maintenance Co</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#0a0a0a; --gold:#b8903a; --gold-dark:#8a6a26; --cream:#faf8f4; --grey:#5b564c; --hairline:#ddd6c7;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:#fff;color:#1a1a1a;font-family:'Inter',system-ui,sans-serif;font-size:14px;}
+  .sheet{max-width:820px;margin:0 auto;padding:0 0 60px;}
+  .headband{background:var(--black);color:var(--cream);display:flex;align-items:center;justify-content:space-between;padding:34px 40px;}
+  .headband .brand{display:flex;align-items:center;gap:16px;}
+  .headband img{width:56px;height:56px;border-radius:8px;object-fit:cover;}
+  .headband .biz-name{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:0.04em;font-size:1.2rem;color:var(--gold);}
+  .headband .biz-slogan{font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:#c9c2b2;margin-top:2px;}
+  .headband .doc-title{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:0.08em;font-size:1.6rem;text-align:right;color:#fff;}
+  .headband .doc-sub{text-align:right;color:var(--gold);font-size:0.8rem;letter-spacing:0.06em;margin-top:4px;}
+
+  .meta-row{display:flex;justify-content:space-between;gap:40px;padding:32px 40px 0;}
+  .meta-block .label{font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:6px;}
+  .meta-block .val{color:#1a1a1a;line-height:1.5;}
+  .meta-block .val small{display:block;color:var(--grey);}
+
+  .details-grid{display:flex;justify-content:space-between;padding:28px 40px 0;gap:40px;}
+  .details-grid table{border-collapse:collapse;}
+  .details-grid td{padding:2px 0;font-size:0.85rem;}
+  .details-grid td.k{color:var(--grey);padding-right:10px;white-space:nowrap;}
+
+  .items{padding:32px 40px 0;}
+  table.items-table{width:100%;border-collapse:collapse;}
+  table.items-table thead th{background:var(--gold);color:#171106;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:0.05em;font-size:0.72rem;text-align:left;padding:10px 12px;}
+  table.items-table thead th.num{text-align:right;}
+  table.items-table tbody td{padding:12px;border-bottom:1px solid var(--hairline);vertical-align:top;}
+  table.items-table tbody td.num{text-align:right;white-space:nowrap;}
+  table.items-table tbody tr:nth-child(even){background:#faf7ef;}
+
+  .totals{width:100%;padding:0 40px;margin-top:8px;}
+  .totals table{margin-left:auto;border-collapse:collapse;min-width:280px;}
+  .totals td{padding:8px 4px;font-size:0.9rem;}
+  .totals td.k{color:var(--grey);text-align:left;}
+  .totals td.v{text-align:right;font-variant-numeric:tabular-nums;}
+  .totals tr.grand td{border-top:2px solid var(--black);font-family:'Oswald',sans-serif;font-size:1.1rem;color:var(--black);padding-top:12px;}
+  .totals tr.grand td.v{color:var(--gold-dark);}
+
+  .validity{margin:32px 40px 0;background:var(--black);color:var(--cream);border-radius:6px;padding:20px 28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;}
+  .validity .label{font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin-bottom:4px;}
+  .validity .val{font-size:0.9rem;}
+
+  .terms{padding:28px 40px 0;color:var(--grey);font-size:0.85rem;}
+  .terms ul{padding-left:18px;margin:8px 0 0;}
+  .terms li{margin-bottom:4px;}
+
+  .accept{padding:32px 40px 0;}
+  .accept-box{border:1px solid var(--hairline);border-radius:6px;padding:24px 28px;}
+  .accept-box .label{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:0.06em;color:var(--gold-dark);font-size:0.85rem;margin-bottom:16px;}
+  .sign-row{display:flex;gap:40px;margin-top:20px;flex-wrap:wrap;}
+  .sign-line{flex:1;min-width:200px;}
+  .sign-line .line{border-bottom:1px solid #999;height:36px;}
+  .sign-line .cap{font-size:0.75rem;color:var(--grey);margin-top:6px;text-transform:uppercase;letter-spacing:0.06em;}
+
+  .footer-note{text-align:center;margin-top:40px;color:var(--gold-dark);font-family:'Oswald',sans-serif;letter-spacing:0.15em;text-transform:uppercase;font-size:0.75rem;}
+
+  @media print{
+    body{font-size:12px;}
+    .headband{padding:24px 32px;}
+    .meta-row,.details-grid,.items,.validity,.terms,.accept{padding-left:32px;padding-right:32px;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="headband">
+    <div class="brand">
+      <img src="../assets/logo-original.png" alt="logo">
+      <div>
+        <div class="biz-name">Such Is Life Maintenance Co</div>
+        <div class="biz-slogan">Armed for the Job</div>
+      </div>
+    </div>
+    <div>
+      <div class="doc-title">Quote</div>
+      <div class="doc-sub">#[QTE-0001]</div>
+    </div>
+  </div>
+
+  <div class="meta-row">
+    <div class="meta-block">
+      <div class="label">From</div>
+      <div class="val">
+        Such Is Life Maintenance Co<br>
+        [Owner Name]<br>
+        [Business Address]<br>
+        [Phone Number] · [Email Address]<br>
+        <small>ABN/Business No: [XX XXX XXX XXX]</small>
+      </div>
+    </div>
+    <div class="meta-block" style="text-align:right;">
+      <div class="label">Quote Details</div>
+      <div class="val">
+        Date Issued: [DD/MM/YYYY]<br>
+        Valid Until: [DD/MM/YYYY]
+      </div>
+    </div>
+  </div>
+
+  <div class="details-grid">
+    <div>
+      <div class="meta-block">
+        <div class="label">Quoted For</div>
+        <table>
+          <tr><td class="k">Name</td><td>[Client Name]</td></tr>
+          <tr><td class="k">Address</td><td>[Client Address]</td></tr>
+          <tr><td class="k">Phone</td><td>[Client Phone]</td></tr>
+          <tr><td class="k">Email</td><td>[Client Email]</td></tr>
+        </table>
+      </div>
+    </div>
+    <div>
+      <div class="meta-block">
+        <div class="label">Job Location</div>
+        <table>
+          <tr><td class="k">Site</td><td>[Job Site Address, if different]</td></tr>
+          <tr><td class="k">Est. Start</td><td>[Proposed date, if known]</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="items">
+    <table class="items-table">
+      <thead>
+        <tr>
+          <th style="width:50%;">Description of Work</th>
+          <th class="num">Qty</th>
+          <th class="num">Rate</th>
+          <th class="num">Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>[Scope item — e.g. Pressure wash driveway and front path]</td>
+          <td class="num">1</td>
+          <td class="num">$[0.00]</td>
+          <td class="num">$[0.00]</td>
+        </tr>
+        <tr>
+          <td>[Scope item]</td>
+          <td class="num">[1]</td>
+          <td class="num">$[0.00]</td>
+          <td class="num">$[0.00]</td>
+        </tr>
+        <tr>
+          <td>[Materials / equipment allowance, if applicable]</td>
+          <td class="num">[1]</td>
+          <td class="num">$[0.00]</td>
+          <td class="num">$[0.00]</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="totals">
+    <table>
+      <tr><td class="k">Subtotal</td><td class="v">$[0.00]</td></tr>
+      <tr><td class="k">Tax / GST ([10]%)</td><td class="v">$[0.00]</td></tr>
+      <tr class="grand"><td class="k">Estimated Total</td><td class="v">$[0.00]</td></tr>
+    </table>
+  </div>
+
+  <div class="validity">
+    <div>
+      <div class="label">Quote Valid For</div>
+      <div class="val">[14 / 30] days from date issued</div>
+    </div>
+    <div>
+      <div class="label">Deposit Required</div>
+      <div class="val">[e.g. 20% to confirm booking, or "None — payable on completion"]</div>
+    </div>
+  </div>
+
+  <div class="terms">
+    <strong>Terms of this quote:</strong>
+    <ul>
+      <li>This is an estimate based on the information available at time of quoting; the final price may vary if the scope changes once work begins.</li>
+      <li>Any additional work outside this scope will be quoted separately before proceeding.</li>
+      <li>Acceptance of this quote confirms the client's agreement to the accompanying Service Agreement.</li>
+      <li>[Add any other standard terms — access requirements, weather-dependent scheduling, etc.]</li>
+    </ul>
+  </div>
+
+  <div class="accept">
+    <div class="accept-box">
+      <div class="label">Acceptance</div>
+      <div>By signing below, the client accepts this quote and authorises the work to proceed.</div>
+      <div class="sign-row">
+        <div class="sign-line"><div class="line"></div><div class="cap">Client Signature</div></div>
+        <div class="sign-line"><div class="line"></div><div class="cap">Date</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-note">Armed for the Job</div>
+
+</div>
+</body>
+</html>
